@@ -10,4 +10,4 @@ I build applied AI tools and backend services in Python. My recent work includes
 
 Based in Georgia (UTC+4). Open to remote engineering work and paid projects.
 
-[Portfolio](https://portfolio-systems-2026.hermannsaliter.chatgpt.site/en/) · [Résumé (PDF)](https://portfolio-systems-2026.hermannsaliter.chatgpt.site/Hermann-Saliter-Applied-AI.pdf) · [Telegram](https://t.me/HermannSaliter) · [CSV script on Fiverr](https://www.fiverr.com/hermannsaliter/write-a-small-python-script-for-one-csv-data-task)
+[Portfolio](https://portfolio-systems-2026.hermannsaliter.chatgpt.site/en/) · [Résumé (PDF)](https://portfolio-systems-2026.hermannsaliter.chatgpt.site/Hermann-Saliter-Applied-AI.pdf) · [Telegram](https://t.me/HermannSaliter) · [CSV script on Fiverr](https://www.fiverr.com/hermannsaliter/write-a-small-python-script-for-one-csv-data-task) · [Python API tutoring in Russian](https://hermann-engineering-notes.hermannsaliter.chatgpt.site/python-api-debugging/)
