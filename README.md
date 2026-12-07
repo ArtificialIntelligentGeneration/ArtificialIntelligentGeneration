@@ -5,6 +5,7 @@ I build applied AI tools and backend integrations with Python and JavaScript. Re
 ## Selected work
 
 - [Catalog and read-only API](https://portfolio-systems-2026.hermannsaliter.chatgpt.site/en/catalog/). I combined three sources into a searchable catalog of 3,529 records and verified that repeat imports preserve the data.
+- [Dot’s Studio](https://dot-3d-studio.hermannsaliter.chatgpt.site/). A first-person 3D demo where a voice request can open a browser on a screen inside the scene. Voice requires a ChatGPT sign-in.
 - [Local dictation for macOS](https://github.com/ArtificialIntelligentGeneration/mac-local-dictation). An open-source tool for dictating text on a Mac.
 - [Telegram toolkit](https://github.com/ArtificialIntelligentGeneration/telegram-agent-kit). Public Python and Telethon code for working with Telegram accounts.
 
